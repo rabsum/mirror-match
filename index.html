@@ -19,6 +19,17 @@
     </div>
   </header>
   <main class="wrap">
+    <section class="ratio-bar" role="group" aria-label="Difficulty level">
+      <button type="button" class="diff-btn active" data-diff="normal" aria-pressed="true">Normal</button>
+      <button type="button" class="diff-btn" data-diff="hard" aria-pressed="false">Hard</button>
+      <button type="button" class="diff-btn" data-diff="extreme" aria-pressed="false">Extreme</button>
+    </section>
+    <section class="ratio-bar" role="group" aria-label="Transform mode">
+      <button type="button" class="ratio-btn active" data-kind="mix" aria-pressed="true">Mix</button>
+      <button type="button" class="ratio-btn" data-kind="horizontal" aria-pressed="false">H-Flip</button>
+      <button type="button" class="ratio-btn" data-kind="vertical" aria-pressed="false">V-Flip</button>
+      <button type="button" class="ratio-btn" data-kind="rot90" aria-pressed="false">Rot 90&deg;</button>
+    </section>
     <section class="stage-card">
       <div class="ref-wrap">
         <p class="label">Reference Pattern — Find its <strong id="axis-name">HORIZONTAL</strong> mirror</p>
